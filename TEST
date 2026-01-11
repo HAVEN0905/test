@@ -1,0 +1,464 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "테스트 중",
+   Icon = 0,
+   LoadingTitle = "로딩 중. . .",
+   LoadingSubtitle = "by HAVEN",
+   ShowText = "HAVEN",
+   Theme = "Bloom",
+
+   ToggleUIKeybind = "K",
+
+   DisableRayfieldPrompts = false,
+   DisableBuildWarnings = false,
+
+   ConfigurationSaving = {
+      Enabled = false,
+      FolderName = nil,
+      FileName = "Big Hub"
+   },
+
+   Discord = {
+      Enabled = false,
+      Invite = "noinvitelink",
+      RememberJoins = true
+   },
+
+   KeySystem = false,
+   KeySettings = {
+      Title = "Untitled",
+      Subtitle = "Key System",
+      Note = "No method of obtaining the key is provided",
+      FileName = "Key",
+      SaveKey = true,
+      GrabKeyFromSite = false,
+      Key = {"Hello"}
+   }
+})
+
+local Tab = Window:CreateTab("🚶‍♀️‍플레이어", nil)
+local MainSection = Tab:CreateSection("목록")
+
+Rayfield:Notify({
+   Title = "스크립트가 실행중. . .",
+   Content = "스크립트가 실행됨",
+   Duration = 8.0,
+   Image = 86033915714660,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "💔재설정",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local killed = false
+
+local function killOnce()
+	if killed then return end
+	if player.Character and player.Character:FindFirstChild("Humanoid") then
+		killed = true
+		player.Character.Humanoid.Health = 0
+	end
+end
+
+killOnce()
+
+player.CharacterAdded:Connect(function()
+	task.wait(0.1)
+	killOnce()
+end)
+
+   end,
+})
+
+local Tab = Window:CreateTab("🛸텔레포트", nil)
+local MainSection = Tab:CreateSection("교도소 내부")
+
+local Button = Tab:CreateButton({   
+   Name = "무기고",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(845.6, 100.0, 2235.0)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "식당",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(885.5, 100.0, 2253.0)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "중앙",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(913.3, 100.0, 2375.0)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "야외",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(792.3, 98.2, 2541.4)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "감옥",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(916.8, 100.0, 2449.7)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "뒷복도",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(978.4, 100.0, 2323.5)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "뒷편",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(953.1, 98.0, 2150.0)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "환풍구",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(897.7, 124.4, 2216.4)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "옥상",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(823.1, 119.0, 2347.2)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local MainSection = Tab:CreateSection("교도소 외부")
+
+local Button = Tab:CreateButton({   
+   Name = "타워(1)",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(822.6, 125.5, 2587.8)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "타워(2)",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(502.8, 125.8 , 2586.1)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "타워(3)",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(503.2, 125.8 , 2071.6)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "타워(4)",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(824.5, 125.8 , 2072.3)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "타워(5)",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(1045.5, 125.8 , 2073.0)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+   Name = "타워(6)",
+   Callback = function()
+   local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+local targetPosition = Vector3.new(1045.0, 125.8 , 2588.0)
+
+local char = player.Character or player.CharacterAdded:Wait()
+local root = char:WaitForChild("HumanoidRootPart")
+
+root.CFrame = CFrame.new(targetPosition)
+
+   end,
+})
+
+local Tab = Window:CreateTab("🗑️삭제", nil)
+local MainSection = Tab:CreateSection("삭제목록")
+
+local Button = Tab:CreateButton({   
+   Name = "🚪문 삭제",
+   Callback = function()
+if not _G._SavedDoor then
+    local door = workspace:FindFirstChild("Doors")
+
+    if door then
+        _G._SavedDoor = door:Clone()
+        _G._SavedDoor.Parent = nil
+        print("Doors 원본 저장 완료")
+    else
+        warn("Doors를 찾지 못해서 저장하지 못함")
+    end
+end
+
+local door = workspace:FindFirstChild("Doors")
+if door then
+    door:Destroy()
+    print("Doors 삭제됨")
+else
+    print("이미 삭제됨")
+end
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+    Name = "🌳나무 삭제",
+    Callback = function()
+        if not _G._SavedTrees then
+            _G._SavedTrees = {}
+        end
+
+        local fixedTrees = {"TreeFolder", "Prison_Trees"}
+
+        for _, treeName in ipairs(fixedTrees) do
+            local treeObj = workspace:FindFirstChild(treeName)
+            if treeObj then
+                if not _G._SavedTrees[treeName] then
+                    _G._SavedTrees[treeName] = treeObj:Clone()
+                    _G._SavedTrees[treeName].Parent = nil
+                    print(treeName .. " 원본 저장 완료")
+                end
+                treeObj:Destroy()
+                print(treeName .. " 삭제됨")
+            else
+                print(treeName .. " 이미 삭제됨")
+            end
+        end
+
+        local trees = workspace:GetChildren()
+        for _, obj in ipairs(trees) do
+            if obj.Name == "Tree" then
+                if not _G._SavedTrees["Tree"] then
+                    _G._SavedTrees["Tree"] = obj:Clone()
+                    _G._SavedTrees["Tree"].Parent = nil
+                    print("Tree 원본 저장 완료")
+                end
+                obj:Destroy()
+                print("Tree 삭제됨")
+            end
+        end
+    end,
+})
+
+
+
+
+
+local MainSection = Tab:CreateSection("복구목록")
+
+local Button = Tab:CreateButton({   
+   Name = "🚪문 복구",
+   Callback = function()
+if _G._SavedDoor then
+    if workspace:FindFirstChild("Doors") then
+        print("Doors가 이미 존재함 → 생성 안 함")
+        return
+    end
+
+    local newDoor = _G._SavedDoor:Clone()
+    newDoor.Parent = workspace
+    print("Doors 생성됨")
+else
+    warn("저장된 Doors가 없습니다.")
+end
+
+   end,
+})
+
+local Button = Tab:CreateButton({   
+    Name = "🌳나무 복구",
+    Callback = function()
+        if _G._SavedTrees then
+            local fixedTrees = {"TreeFolder", "Prison_Trees"}
+
+            for _, treeName in ipairs(fixedTrees) do
+                if workspace:FindFirstChild(treeName) then
+                    print(treeName .. "가 이미 존재함 → 생성 안 함")
+                elseif _G._SavedTrees[treeName] then
+                    local newTree = _G._SavedTrees[treeName]:Clone()
+                    newTree.Parent = workspace
+                    print(treeName .. " 생성됨")
+                else
+                    warn("저장된 " .. treeName .. "가 없습니다.")
+                end
+            end
+
+            if workspace:FindFirstChild("Tree") then
+                print("Tree가 이미 존재함 → 생성 안 함")
+            elseif _G._SavedTrees["Tree"] then
+                local newTree = _G._SavedTrees["Tree"]:Clone()
+                newTree.Parent = workspace
+                print("Tree 생성됨")
+            else
+                warn("저장된 Tree가 없습니다.")
+            end
+        else
+            warn("저장된 나무가 없습니다.")
+        end
+    end,
+})
+
+
+local Tab = Window:CreateTab("🗞️기타", nil)
+local MainSection = Tab:CreateSection("목록")
+
+local Button = Tab:CreateButton({   
+   Name = "재접",
+   Callback = function()
+   local TeleportService = game:GetService("TeleportService")
+local Players = game:GetService("Players")
+
+local player = Players.LocalPlayer
+local placeId = game.PlaceId
+local currentJobId = game.JobId
+
+TeleportService:TeleportToPlaceInstance(placeId, currentJobId, player)
+
+   end,
+})
